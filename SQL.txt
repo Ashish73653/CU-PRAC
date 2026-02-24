@@ -1,0 +1,5 @@
+Select * from emp;
+Select * from emp where enam="JOHN";
+Select * from emp;
+Select * from emp where job="ER";
+Select * from emp;
